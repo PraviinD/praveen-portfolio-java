@@ -1,0 +1,461 @@
+[
+  {
+    "id": "cosmokids",
+    "title": "CosmoKids",
+    "type": "Educational Mobile Application",
+    "subtitle": "Interactive Universe Builder & Educational Mobile Application",
+    "summary": "Interactive space education app featuring solar-system exploration, a custom universe builder, learning missions, and cloud-powered leaderboards.",
+    "tech": [
+      "Flutter",
+      "Dart",
+      "Firebase",
+      "Cloud Functions"
+    ],
+    "overview": "CosmoKids is an interactive educational application designed to help users explore space through engaging activities, a personalized universe builder, missions, and progression features.",
+    "features": [
+      "Authentication and personalized user profiles",
+      "Junior and Explorer learning modes",
+      "Interactive universe builder",
+      "Missions and leaderboard",
+      "Firebase backend integration",
+      "Automated Firestore security-rule tests"
+    ],
+    "contribution": "Individual project \u00b7 Memorial University COMP 4768 \u00b7 Fall 2026",
+    "links": [
+      {
+        "label": "Source Code",
+        "url": "https://github.com/PraviinD/CosmoKids",
+        "kind": "github"
+      }
+    ],
+    "screenshots": [
+      {
+        "src": "assets/projects/cosmokids/home.png",
+        "caption": "Home"
+      },
+      {
+        "src": "assets/projects/cosmokids/leaderboard.png",
+        "caption": "Leaderboard"
+      },
+      {
+        "src": "assets/projects/cosmokids/planet-details.png",
+        "caption": "Planet Details"
+      },
+      {
+        "src": "assets/projects/cosmokids/planet-detective.png",
+        "caption": "Planet Detective"
+      },
+      {
+        "src": "assets/projects/cosmokids/planet-order-mission.png",
+        "caption": "Planet Order Mission"
+      },
+      {
+        "src": "assets/projects/cosmokids/saved-universes.png",
+        "caption": "Saved Universes"
+      },
+      {
+        "src": "assets/projects/cosmokids/solar-system.png",
+        "caption": "Solar System"
+      },
+      {
+        "src": "assets/projects/cosmokids/universe-builder.png",
+        "caption": "Universe Builder"
+      },
+      {
+        "src": "assets/projects/cosmokids/universe-passport.png",
+        "caption": "Universe Passport"
+      }
+    ]
+  },
+  {
+    "id": "ricochet-robots",
+    "title": "Ricochet Robots",
+    "type": "Multiplayer Strategy Game",
+    "subtitle": "Java game development and software engineering",
+    "summary": "Multiplayer robot strategy game with sliding movements, a 16 \u00d7 16 board, in-game hints and collaborative UML-driven development.",
+    "tech": [
+      "Java",
+      "Swing",
+      "UML",
+      "BFS"
+    ],
+    "overview": "A team-built adaptation of Ricochet Robots using Java. The game models a 16 \u00d7 16 board, move constraints, targets, and solution hints.",
+    "features": [
+      "Implemented robot movement and wall, robot, and boundary checks",
+      "Worked with teammates on a breadth-first search solver and hints",
+      "Tested randomized starting positions and target chips",
+      "Produced UML diagrams, use cases and supporting design documentation"
+    ],
+    "contribution": "Team of five \u00b7 Memorial University COMP 2005 \u00b7 Fall 2026",
+    "links": [],
+    "screenshots": [
+      {
+        "src": "assets/projects/ricochet-robots/01-main-menu.png",
+        "caption": "Main Menu"
+      },
+      {
+        "src": "assets/projects/ricochet-robots/02-gameplay.png",
+        "caption": "Gameplay"
+      },
+      {
+        "src": "assets/projects/ricochet-robots/03-bfs-hint.png",
+        "caption": "Bfs Hint"
+      },
+      {
+        "src": "assets/projects/ricochet-robots/04-robot-movement.png",
+        "caption": "Robot Movement"
+      },
+      {
+        "src": "assets/projects/ricochet-robots/05-pause-menu.png",
+        "caption": "Pause Menu"
+      }
+    ]
+  },
+  {
+    "id": "lime-shap",
+    "title": "LIME vs. SHAP",
+    "type": "Explainable AI Research",
+    "subtitle": "Explaining student performance predictions",
+    "summary": "Comparative study of two model-interpretability methods with Python notebooks and an interactive Gradio demonstration.",
+    "tech": [
+      "Python",
+      "LIME",
+      "SHAP",
+      "Jupyter",
+      "Gradio"
+    ],
+    "overview": "A research project examining how LIME and SHAP describe feature contributions to student-performance model predictions.",
+    "features": [
+      "Compared local feature explanations using LIME and SHAP",
+      "Developed a Python analysis notebook",
+      "Prepared an interactive Gradio demonstration",
+      "Co-authored the research and interpretation of findings"
+    ],
+    "contribution": "Team of two \u00b7 Memorial University COMP 4802 \u00b7 Spring 2026",
+    "links": [
+      {
+        "label": "Source Code",
+        "url": "https://github.com/SimantaAhmed/LIME-vs-SHAP--Student-performance",
+        "kind": "github"
+      }
+    ],
+    "screenshots": [
+      {
+        "src": "assets/projects/lime-shap/01-project-overview.png",
+        "caption": "Project Overview"
+      },
+      {
+        "src": "assets/projects/lime-shap/02-decision-tree.png",
+        "caption": "Decision Tree"
+      },
+      {
+        "src": "assets/projects/lime-shap/03-xgboost.png",
+        "caption": "Xgboost"
+      },
+      {
+        "src": "assets/projects/lime-shap/04-shap-explanation.png",
+        "caption": "Shap Explanation"
+      },
+      {
+        "src": "assets/projects/lime-shap/05-lime-explanation.png",
+        "caption": "Lime Explanation"
+      }
+    ]
+  },
+  {
+    "id": "textbook-exchange",
+    "title": "Textbook Exchange",
+    "type": "Student Marketplace Application",
+    "subtitle": "Student textbook marketplace built with Flutter",
+    "summary": "Mobile marketplace for posting and browsing free or priced books, saved listings, and seller management.",
+    "tech": [
+      "Flutter",
+      "Dart",
+      "Firebase",
+      "GoRouter"
+    ],
+    "overview": "A student-focused textbook marketplace developed as an individual mobile development assignment.",
+    "features": [
+      "Post textbook listings with photos and optional prices",
+      "Email authentication and account-specific listing controls",
+      "Save listings and mark books as sold",
+      "Edit or delete listings as the seller",
+      "Firestore security-rule testing"
+    ],
+    "contribution": "Individual assignment \u00b7 Memorial University COMP 4768 \u00b7 Fall 2026",
+    "links": [],
+    "screenshots": []
+  },
+  {
+    "id": "connect-four-ai",
+    "title": "Connect Four AI",
+    "type": "Adversarial Search",
+    "subtitle": "Human-versus-computer Connect Four game",
+    "summary": "AI game opponent using Minimax and alpha-beta pruning to evaluate moves.",
+    "tech": [
+      "JavaScript",
+      "Minimax",
+      "Alpha-Beta Pruning"
+    ],
+    "overview": "A Connect Four AI assignment in which the computer evaluates possible moves using adversarial search.",
+    "features": [
+      "Minimax decision-making against a human player",
+      "Alpha-beta pruning to avoid irrelevant branches",
+      "Move analysis demonstrated across multiple search depths"
+    ],
+    "contribution": "Individual assignment \u00b7 Memorial University COMP 3200 \u00b7 Winter 2026",
+    "links": [],
+    "screenshots": [
+      {
+        "src": "assets/projects/connect-four-ai/depth1-win.png",
+        "caption": "Depth1 Win"
+      },
+      {
+        "src": "assets/projects/connect-four-ai/depth2-block.png",
+        "caption": "Depth2 Block"
+      },
+      {
+        "src": "assets/projects/connect-four-ai/depth3-win.png",
+        "caption": "Depth3 Win"
+      },
+      {
+        "src": "assets/projects/connect-four-ai/depth4-block.png",
+        "caption": "Depth4 Block"
+      }
+    ]
+  },
+  {
+    "id": "portfolio",
+    "title": "Personal Portfolio Website",
+    "type": "Full-stack Web Project",
+    "subtitle": "Interactive Java Spring Boot developer portfolio",
+    "summary": "This website combines a Spring Boot REST API with a Three.js animated solar-system interface.",
+    "tech": [
+      "Java",
+      "Spring Boot",
+      "Maven",
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "Three.js"
+    ],
+    "overview": "A personal portfolio developed and run locally with Maven and Spring Boot, presenting projects, skills, and professional experience. AI-assisted development was used to organize the content and interface.",
+    "features": [
+      "Java Spring Boot REST API providing profile data",
+      "Interactive Three.js solar system background",
+      "Responsive project gallery with detail views",
+      "Accessible resource links and mobile navigation"
+    ],
+    "contribution": "Personal project \u00b7 December 2026 \u2013 Present",
+    "links": [],
+    "screenshots": []
+  },
+  {
+    "id": "mathquiz",
+    "title": "MathQuiz",
+    "type": "Android Quiz Application",
+    "subtitle": "Android mathematics quiz application",
+    "summary": "Android quiz app featuring account registration, math quizzes, high scores, and game history.",
+    "tech": [
+      "Java",
+      "Android",
+      "Firebase Realtime Database"
+    ],
+    "overview": "A personal Android application for practicing mathematics questions, with progress and scores linked to user accounts.",
+    "features": [
+      "User registration and sign-in",
+      "Mathematics quiz gameplay",
+      "High-score tracking",
+      "Game history and review of past performance"
+    ],
+    "contribution": "Personal project \u00b7 2022",
+    "links": [
+      {
+        "label": "Source Code",
+        "url": "https://github.com/PraviinD/MathQuiz",
+        "kind": "github"
+      }
+    ],
+    "screenshots": [
+      {
+        "src": "assets/projects/mathquiz/01-welcome.png",
+        "caption": "Welcome"
+      },
+      {
+        "src": "assets/projects/mathquiz/02-login.png",
+        "caption": "Login"
+      },
+      {
+        "src": "assets/projects/mathquiz/03-register.png",
+        "caption": "Register"
+      },
+      {
+        "src": "assets/projects/mathquiz/04-main-menu.png",
+        "caption": "Main Menu"
+      },
+      {
+        "src": "assets/projects/mathquiz/05-difficulty.png",
+        "caption": "Difficulty"
+      },
+      {
+        "src": "assets/projects/mathquiz/06-gameplay.png",
+        "caption": "Gameplay"
+      },
+      {
+        "src": "assets/projects/mathquiz/07-final-score.png",
+        "caption": "Final Score"
+      },
+      {
+        "src": "assets/projects/mathquiz/08-overflow-menu.png",
+        "caption": "Overflow Menu"
+      },
+      {
+        "src": "assets/projects/mathquiz/09-high-scores.png",
+        "caption": "High Scores"
+      },
+      {
+        "src": "assets/projects/mathquiz/10-game-history.png",
+        "caption": "Game History"
+      },
+      {
+        "src": "assets/projects/mathquiz/11-sign-out.png",
+        "caption": "Sign Out"
+      }
+    ]
+  },
+  {
+    "id": "happy-bites",
+    "title": "Happy Bites",
+    "type": "Android Ordering Application",
+    "subtitle": "Bakery ordering and checkout application",
+    "summary": "Android food ordering app with product browsing, customer accounts, cart, checkout, and order history.",
+    "tech": [
+      "Java",
+      "Android",
+      "Firebase Realtime Database"
+    ],
+    "overview": "An Android bakery ordering application developed as a team project, with a focus on order processing and customer experience.",
+    "features": [
+      "Product browsing and customer authentication",
+      "Shopping cart, ordering and checkout",
+      "Real-time Firebase data storage",
+      "Report generation and account features"
+    ],
+    "contribution": "Team of five \u00b7 SLIIT Academy \u00b7 2021",
+    "links": [
+      {
+        "label": "Source Code",
+        "url": "https://github.com/PraviinD/happy-bites-android",
+        "kind": "github"
+      }
+    ],
+    "screenshots": [
+      {
+        "src": "assets/projects/happy-bites/cart.png",
+        "caption": "Cart"
+      },
+      {
+        "src": "assets/projects/happy-bites/dashboard.png",
+        "caption": "Dashboard"
+      },
+      {
+        "src": "assets/projects/happy-bites/feedback.png",
+        "caption": "Feedback"
+      },
+      {
+        "src": "assets/projects/happy-bites/intro.png",
+        "caption": "Intro"
+      },
+      {
+        "src": "assets/projects/happy-bites/login.png",
+        "caption": "Login"
+      },
+      {
+        "src": "assets/projects/happy-bites/orders.png",
+        "caption": "Orders"
+      },
+      {
+        "src": "assets/projects/happy-bites/product-details.png",
+        "caption": "Product Details"
+      },
+      {
+        "src": "assets/projects/happy-bites/profile.png",
+        "caption": "Profile"
+      },
+      {
+        "src": "assets/projects/happy-bites/rating.png",
+        "caption": "Rating"
+      },
+      {
+        "src": "assets/projects/happy-bites/signup.png",
+        "caption": "Signup"
+      },
+      {
+        "src": "assets/projects/happy-bites/welcome.png",
+        "caption": "Welcome"
+      }
+    ]
+  },
+  {
+    "id": "shadow-brokers",
+    "title": "The Shadow Brokers Leak",
+    "type": "Cybersecurity Case Study",
+    "subtitle": "WannaCry and NotPetya security analysis",
+    "summary": "22-page team report and presentation on security consequences and confidentiality, integrity and availability.",
+    "tech": [
+      "Cybersecurity",
+      "Research",
+      "Security Analysis"
+    ],
+    "overview": "A cybersecurity case study discussing the Shadow Brokers leak and impacts associated with WannaCry and NotPetya.",
+    "features": [
+      "Authored security concepts and functional requirements sections",
+      "Examined confidentiality, integrity and availability impacts",
+      "Prepared and presented research findings"
+    ],
+    "contribution": "Team of three \u00b7 Memorial University COMP 3019 \u00b7 Fall 2026",
+    "links": [],
+    "screenshots": []
+  },
+  {
+    "id": "kmeans",
+    "title": "K-Means Clustering",
+    "type": "Academic Presentation",
+    "subtitle": "Introduction to unsupervised clustering",
+    "summary": "Academic presentation explaining the principles of K-means clustering.",
+    "tech": [
+      "Machine Learning",
+      "K-Means",
+      "Presentation"
+    ],
+    "overview": "A presentation prepared and delivered on the principles of K-means clustering in unsupervised learning.",
+    "features": [
+      "Explained clustering principles",
+      "Prepared and delivered an academic presentation"
+    ],
+    "contribution": "Individual \u00b7 Memorial University COMP 3202 \u00b7 Winter 2026",
+    "links": [],
+    "screenshots": []
+  },
+  {
+    "id": "explore",
+    "title": "Explore",
+    "type": "Stop-motion Animation",
+    "subtitle": "Astronaut journey to Mars",
+    "summary": "Collaborative stop-motion animation created from 2,221 photographs at 12 frames per second.",
+    "tech": [
+      "Stop Motion",
+      "After Effects",
+      "Premiere Pro"
+    ],
+    "overview": "A handcrafted stop-motion animation showing an astronaut\u2019s journey to Mars, created with paper scenery and a photographic animation workflow.",
+    "features": [
+      "Created paper characters and scenery",
+      "Produced 2,221 photographs",
+      "Edited animation at 12 frames per second"
+    ],
+    "contribution": "Team of two \u00b7 SLIIT Academy \u00b7 2021",
+    "links": [],
+    "screenshots": []
+  }
+]

@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Praveen Dhanaraj — Portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500&family=JetBrains+Mono&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head><body>
+<canvas id="bg"></canvas><div class="scan"></div>
+<nav><a class="brand p" href="#top">PD://orbit</a><button type="button" id="menuToggle" class="menu-toggle" aria-label="Open navigation" aria-expanded="false" aria-controls="navLinks">☰</button><div id="navLinks" class="nav-links"><a href="#about">about</a><a href="#projects">projects</a><a href="#skills">skills</a><a href="#experience">experience</a><a href="#employment">other employment</a><a href="#education">education</a><a href="#orbit">orbit</a><a href="#contact">contact</a></div></nav>
+<header id="top">
+  <p class="mono p reveal">&gt; initializing launch sequence_</p>
+  <h1 class="reveal">Praveen<br><span class="grad">Dhanaraj</span></h1>
+  <p class="muted lead reveal" id="tagline"></p>
+  <a href="#about" class="mono p small reveal">SCROLL TO EXPLORE ↓</a>
+</header>
+<main id="content"></main><div id="projectOverlay" class="project-overlay" hidden aria-hidden="true"><div class="project-dialog glass" role="dialog" aria-modal="true" aria-labelledby="projectTitle"><button class="close-project" type="button" aria-label="Close project details">✕</button><div id="projectDetail"></div></div></div><div id="lightbox" class="lightbox" hidden aria-hidden="true"><button type="button" id="lightboxClose" aria-label="Close screenshot">✕</button><button type="button" id="lightboxPrev" aria-label="Previous screenshot">‹</button><figure><img id="lightboxImage" alt="Project screenshot"><figcaption id="lightboxCaption"></figcaption></figure><button type="button" id="lightboxNext" aria-label="Next screenshot">›</button></div>
+<footer class="mono muted small">© 2026 Praveen Dhanaraj · end of transmission</footer>
+<script type="importmap">{"imports":{"three":"https://unpkg.com/three@0.169.0/build/three.module.js"}}</script>
+<script type="module" src="app.js"></script>
+</body></html>
