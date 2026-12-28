@@ -20,7 +20,7 @@
       "Firebase backend integration",
       "Automated Firestore security-rule tests"
     ],
-    "contribution": "Individual project \u00b7 Memorial University COMP 4768 \u00b7 Fall 2026",
+    "contribution": "Individual project · Memorial University COMP 4768 · Fall 2026",
     "links": [
       {
         "label": "Source Code",
@@ -65,28 +65,29 @@
         "src": "assets/projects/cosmokids/universe-passport.png",
         "caption": "Universe Passport"
       }
-    ]
+    ],
+    "cover": "assets/projects/covers/cosmokids.webp"
   },
   {
     "id": "ricochet-robots",
     "title": "Ricochet Robots",
     "type": "Multiplayer Strategy Game",
     "subtitle": "Java game development and software engineering",
-    "summary": "Multiplayer robot strategy game with sliding movements, a 16 \u00d7 16 board, in-game hints and collaborative UML-driven development.",
+    "summary": "Multiplayer robot strategy game with sliding movements, a 16 × 16 board, in-game hints and collaborative UML-driven development.",
     "tech": [
       "Java",
       "Swing",
       "UML",
       "BFS"
     ],
-    "overview": "A team-built adaptation of Ricochet Robots using Java. The game models a 16 \u00d7 16 board, move constraints, targets, and solution hints.",
+    "overview": "A team-built adaptation of Ricochet Robots using Java. The game models a 16 × 16 board, move constraints, targets, and solution hints.",
     "features": [
       "Implemented robot movement and wall, robot, and boundary checks",
       "Worked with teammates on a breadth-first search solver and hints",
       "Tested randomized starting positions and target chips",
       "Produced UML diagrams, use cases and supporting design documentation"
     ],
-    "contribution": "Team of five \u00b7 Memorial University COMP 2005 \u00b7 Fall 2026",
+    "contribution": "Team of five · Memorial University COMP 2005 · Fall 2026",
     "links": [],
     "screenshots": [
       {
@@ -109,7 +110,8 @@
         "src": "assets/projects/ricochet-robots/05-pause-menu.png",
         "caption": "Pause Menu"
       }
-    ]
+    ],
+    "cover": "assets/projects/covers/ricochet-robots.webp"
   },
   {
     "id": "lime-shap",
@@ -131,7 +133,7 @@
       "Prepared an interactive Gradio demonstration",
       "Co-authored the research and interpretation of findings"
     ],
-    "contribution": "Team of two \u00b7 Memorial University COMP 4802 \u00b7 Spring 2026",
+    "contribution": "Team of two · Memorial University COMP 4802 · Spring 2026",
     "links": [
       {
         "label": "Source Code",
@@ -160,7 +162,8 @@
         "src": "assets/projects/lime-shap/05-lime-explanation.png",
         "caption": "Lime Explanation"
       }
-    ]
+    ],
+    "cover": "assets/projects/covers/lime-shap.webp"
   },
   {
     "id": "textbook-exchange",
@@ -182,7 +185,7 @@
       "Edit or delete listings as the seller",
       "Firestore security-rule testing"
     ],
-    "contribution": "Individual assignment \u00b7 Memorial University COMP 4768 \u00b7 Fall 2026",
+    "contribution": "Individual assignment · Memorial University COMP 4768 · Fall 2026",
     "links": [],
     "screenshots": []
   },
@@ -203,7 +206,7 @@
       "Alpha-beta pruning to avoid irrelevant branches",
       "Move analysis demonstrated across multiple search depths"
     ],
-    "contribution": "Individual assignment \u00b7 Memorial University COMP 3200 \u00b7 Winter 2026",
+    "contribution": "Individual assignment · Memorial University COMP 3200 · Winter 2026",
     "links": [],
     "screenshots": [
       {
@@ -222,7 +225,8 @@
         "src": "assets/projects/connect-four-ai/depth4-block.png",
         "caption": "Depth4 Block"
       }
-    ]
+    ],
+    "cover": "assets/projects/covers/connect-four-ai.webp"
   },
   {
     "id": "portfolio",
@@ -246,9 +250,10 @@
       "Responsive project gallery with detail views",
       "Accessible resource links and mobile navigation"
     ],
-    "contribution": "Personal project \u00b7 December 2026 \u2013 Present",
+    "contribution": "Personal project · December 2026 – Present",
     "links": [],
-    "screenshots": []
+    "screenshots": [],
+    "cover": "assets/projects/covers/portfolio.webp"
   },
   {
     "id": "mathquiz",
@@ -268,7 +273,7 @@
       "High-score tracking",
       "Game history and review of past performance"
     ],
-    "contribution": "Personal project \u00b7 2022",
+    "contribution": "Personal project · 2022",
     "links": [
       {
         "label": "Source Code",
@@ -321,7 +326,8 @@
         "src": "assets/projects/mathquiz/11-sign-out.png",
         "caption": "Sign Out"
       }
-    ]
+    ],
+    "cover": "assets/projects/covers/mathquiz.webp"
   },
   {
     "id": "happy-bites",
@@ -341,7 +347,7 @@
       "Real-time Firebase data storage",
       "Report generation and account features"
     ],
-    "contribution": "Team of five \u00b7 SLIIT Academy \u00b7 2021",
+    "contribution": "Team of five · SLIIT Academy · 2021",
     "links": [
       {
         "label": "Source Code",
@@ -394,7 +400,8 @@
         "src": "assets/projects/happy-bites/welcome.png",
         "caption": "Welcome"
       }
-    ]
+    ],
+    "cover": "assets/projects/covers/happy-bites.webp"
   },
   {
     "id": "shadow-brokers",
@@ -413,9 +420,10 @@
       "Examined confidentiality, integrity and availability impacts",
       "Prepared and presented research findings"
     ],
-    "contribution": "Team of three \u00b7 Memorial University COMP 3019 \u00b7 Fall 2026",
+    "contribution": "Team of three · Memorial University COMP 3019 · Fall 2026",
     "links": [],
-    "screenshots": []
+    "screenshots": [],
+    "cover": "assets/projects/covers/shadow-brokers.webp"
   },
   {
     "id": "kmeans",
@@ -433,9 +441,10 @@
       "Explained clustering principles",
       "Prepared and delivered an academic presentation"
     ],
-    "contribution": "Individual \u00b7 Memorial University COMP 3202 \u00b7 Winter 2026",
+    "contribution": "Individual · Memorial University COMP 3202 · Winter 2026",
     "links": [],
-    "screenshots": []
+    "screenshots": [],
+    "cover": "assets/projects/covers/kmeans.webp"
   },
   {
     "id": "explore",
@@ -448,14 +457,15 @@
       "After Effects",
       "Premiere Pro"
     ],
-    "overview": "A handcrafted stop-motion animation showing an astronaut\u2019s journey to Mars, created with paper scenery and a photographic animation workflow.",
+    "overview": "A handcrafted stop-motion animation showing an astronaut’s journey to Mars, created with paper scenery and a photographic animation workflow.",
     "features": [
       "Created paper characters and scenery",
       "Produced 2,221 photographs",
       "Edited animation at 12 frames per second"
     ],
-    "contribution": "Team of two \u00b7 SLIIT Academy \u00b7 2021",
+    "contribution": "Team of two · SLIIT Academy · 2021",
     "links": [],
-    "screenshots": []
+    "screenshots": [],
+    "cover": "assets/projects/covers/explore.webp"
   }
 ]
